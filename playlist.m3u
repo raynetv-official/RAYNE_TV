@@ -381,8 +381,6 @@ https://azura.yesfm.com.ph/listen/yes_fm_manila/radio.mp3
 https://tls.radyoph.com/secure.php?token=e65da9db216c01cc4bb7de86cdafc78f
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/848/star-fm-manila.c6a245b5.png" group-title="6.RADIO STATION",102.7 Star FM
 https://stream.zeno.fm/69b1kf7q0y5tv
-#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/224/1035-k-lite.e3e0d2a2.png" group-title="6.RADIO STATION",103.5 All Radio
-http://103.36.17.18:8000/stream
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/252/dwft-fm2-1043.4099fc68.png" group-title="6.RADIO STATION",104.3 Capital FM2
 http://122.53.138.32:8000/dwbr.mp3
 #EXTINF:-1 tvg-logo="https://deadline.com/wp-content/uploads/2019/04/netflix-logo-print_cmyk-e1559068171400.jpg?w=681&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;h=383&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;crop=1" group-title="7.MOVIES PREMIUM",NETFLIX CHANNEL
