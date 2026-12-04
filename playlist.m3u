@@ -389,3 +389,5 @@ http://154.73.52.233:8000/play/a00r/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=91a5e6327c844f09b2186d3a5e7c2041:984beb3aeff3554c1a5acc04d6044e55
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_pbarush_hd1/default/index.mpd
+#EXTINF:-1 tvg-logo="https://images.zeno.fm/xVlBTEgoN2_NI3nbwM_hwiVeHes5UTdGDU29yNlVqeM/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0lqTF90NkFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ0luTVNxblFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTc0NjQ2ODc3MzAwMA" group-title="6.RADIO STATION",BRGY LS 97.1
+https://stream.zeno.fm/dphe9050afhvv
