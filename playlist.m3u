@@ -282,7 +282,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_ott.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/546784.m3u8
-#EXTINF:-1 tvg-logo="https://p1.hiclipart.com/preview/960/979/640/tv-channel-icons-pack-gma-life-tv-color-png-icon.jpg" group-title="5.ASTRO ONE CHANNEL",GMA Life TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cd/GMA_LifeTV_logo.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" group-title="5.ASTRO ONE CHANNEL",GMA Life TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d308ef487f54107b7da758e195ecbd3:9d4004d4c065dd4b85ad5bd12c35386f
 #KODIPROP:inputstream.adaptive.manifest_type=dash
