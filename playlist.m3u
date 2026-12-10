@@ -397,3 +397,5 @@ https://stream.zeno.fm/uhzkr4nqam0uv
 rtmp://210.4.112.99:1935/tapdmv/TVN_movies
 #EXTINF:-1 tvg-id="tmc.ph" tvg-logo="https://haspcms-viva.s3.ap-southeast-1.amazonaws.com/01KCGDT4R4V5RQV1YFBMDQR6PH.webp" group-title="MOVIES",TMC
 https://maruyatvph.com/con/tmc.mpd
+#EXTINF:-1 tvg-logo="https://unlocator.com/wp-content/uploads/2019/02/asiancrush-1.svg",AsianCrush
+https://cineverse.g-mana.live/media/1ebfbe30-c35c-4404-8bc5-0339d750eb58/mainManifest.m3u8
