@@ -399,3 +399,5 @@ rtmp://210.4.112.99:1935/tapdmv/TVN_movies
 https://maruyatvph.com/con/tmc.mpd
 #EXTINF:-1 tvg-logo="https://unlocator.com/wp-content/uploads/2019/02/asiancrush-1.svg" group-title="MOVIES",AsianCrush
 https://cineverse.g-mana.live/media/1ebfbe30-c35c-4404-8bc5-0339d750eb58/mainManifest.m3u8
+#EXTINF:-1 tvg-id="nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Nickelodeon_2023_logo_%28outline%29.svg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" group-title="KIDS EDUCATION",Nickelodeon
+http://peach.whatbox.ca:12232/stream/cignal/nickelodeonsd/master.m3u8?u=FiliTVUnpaid&p=656d3abf8ba691e8c86bbbf696027d238d322c4e4844b1bf20b5d186d724c2ed
