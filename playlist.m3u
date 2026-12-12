@@ -18,7 +18,7 @@ http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/546783.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZOqMJfw.png" group-title="LOCAL CHANNEL",GMA Pinoy TV
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
-https://cdn.ganbaruby23.xyz/stream/iwanttfc/gmapinoytv/master.m3u8?u=FiliTV&p=ea3e07a61f5af654b1bc96090db16bf246337738d5fceae3401a1205f2f8a60f
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/4524.m3u8
 #EXTINF:-1 tvg-id="575520" tvg-name="gtv.ph" tvg-logo="https://i.imgur.com/geuq18u.png" group-title="LOCAL CHANNEL",GTV
 http://136.158.97.2:6610/001/2/ch00000090990000001143/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrwAtJC%2BsmBQ5ARU076BdkhytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001313&contentid=ch00000000000000001313&videoid=ch00000090990000001143&recommendtype=0&userid=1590268675436&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=AAIUZ2MAG7XXXX&NeedJITP=1&JITPMediaType=DASH&IASHttpSessionId=OTT277175920261210112113011982&JITPDRMType=NO
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f5/IBC_13_Logo_2012.png/revision/latest?cb=20170830080345" group-title="LOCAL CHANNEL",IBC 13
