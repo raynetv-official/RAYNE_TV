@@ -401,3 +401,5 @@ https://cineverse.g-mana.live/media/1ebfbe30-c35c-4404-8bc5-0339d750eb58/mainMan
 http://peach.whatbox.ca:12232/stream/cignal/nickelodeonsd/master.m3u8?u=FiliTVUnpaid&p=656d3abf8ba691e8c86bbbf696027d238d322c4e4844b1bf20b5d186d724c2ed
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/12/Dora_the_Explorer_logo.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" group-title="KIDS CHANNEL",DORA
 https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz1bnmSgL_pJCR7F7Tc4bVk0rvfMugW2OzIw&amp;s" group-title="KIDS CHANNEL",LEGO
+https://dltiqboxjw21d.cloudfront.net/index.m3u8
