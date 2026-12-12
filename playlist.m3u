@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWjn-8dT-wzCiUhtyjei8SZiODb_rtDsXOJ02jhEXQULanKiQnTic4ffo-&s=10" group-title="LIVE",FURY vs JOSHUA
+http://skysmt.com:80/live/1282839393@@/23939394949/295623.ts
 #EXTINF:-1 tvg-id="aliw.ph" tvg-name="ALIW23" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/master/countries/philippines/aliw-channel-23-ph.png" group-title="LOCAL CHANNEL",ALIW23
 http://136.239.173.3:6610/001/2/ch00000090990000001109/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bp%2BWYKp0pXQLOnfpLMLHi2tytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001234&contentid=ch00000000000000001234&videoid=ch00000090990000001109&recommendtype=0&userid=1657667082928&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=JK9HJ5J3VGXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="kapamilya.ph" tvg-name="Kapamilya" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5e/Kapamilya_Channel_hd_flat_latest.png/revision/latest?cb=20240502124554" group-title="LOCAL CHANNEL",KAPAMILYA
