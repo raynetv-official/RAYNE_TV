@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="zerostreams.774deda46732d291" tvg-name="UFC 335: Oliveira vs Lopes" tvg-logo="https://static.ppvservices.st/assets/thumb/eab32ef0996852f9de69bc33963114f1-thumbnail.jpg" group-title="UFC" x-stream-status="unverified",UFC 335: Oliveira vs Lopes — Feed 1
+#EXTINF:-1 tvg-id="" tvg-name="UFC_Oliveira vs Lopes" tvg-logo="https://static.ppvservices.st/assets/thumb/eab32ef0996852f9de69bc33963114f1-thumbnail.jpg" group-title="UFC" x-stream-status="unverified",UFC 335: Oliveira vs Lopes — Feed 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/ufc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/sn.m3u8
