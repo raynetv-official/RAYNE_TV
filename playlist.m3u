@@ -1,31 +1,39 @@
+
 #EXTM3U
-#EXTINF:-1 tvg-id="zerostreams.90a795ca6ab5621b" tvg-name="NBA | Boston Celtics vs Brooklyn Nets" group-title="NBA" x-stream-status="verified",NBA | Boston Celtics vs Brooklyn Nets
-https://tedesco.formaturamaxi.com.br/nba.m3u8
 
-#EXTINF:-1 tvg-id="zerostreams.a96973e26e41e7e4" tvg-name="NBA | Detroit Pistons vs Indiana Pacers" group-title="NBA" x-stream-status="unverified",NBA | Detroit Pistons vs Indiana Pacers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://tedesco.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 tvg-name="Toronto Raptors vs Charlotte Hornets" group-title="NBA SCHEDULE",TORONTO RAPTORS VS CHARLOTTE HORNETS - 8:00 AM
+http://example.com/tor-vs-cha
 
-#EXTINF:-1 tvg-id="zerostreams.90e298ac81863038" tvg-name="NBA | Toronto Raptors vs Oklahoma City Thunder" group-title="NBA" x-stream-status="verified",NBA | Toronto Raptors vs Oklahoma City Thunder
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTINF:-1 tvg-name="Brooklyn Nets vs Detroit Pistons" group-title="NBA SCHEDULE",BROOKLYN NETS VS DETROIT PISTONS - 8:00 AM
+http://example.com/bkn-vs-det
 
-#EXTINF:-1 tvg-id="zerostreams.f1320cc92c40b210" tvg-name="NBA | Houston Rockets vs Chicago Bulls" group-title="NBA" x-stream-status="unverified",NBA | Houston Rockets vs Chicago Bulls
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://tedesco.formaturamaxi.com.br/nba4.m3u8
+#EXTINF:-1 tvg-name="Philadelphia 76ers vs Orlando Magic" group-title="NBA SCHEDULE",PHILADELPHIA 76ERS VS ORLANDO MAGIC - 8:00 AM
+http://example.com/phi-vs-orl
 
-#EXTINF:-1 tvg-id="zerostreams.7d97038f1556116a" tvg-name="NBA | Los Angeles Clippers vs San Antonio Spurs" group-title="NBA" x-stream-status="verified",NBA | Los Angeles Clippers vs San Antonio Spurs
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/mlb10.m3u8
+#EXTINF:-1 tvg-name="Washington Wizards vs Boston Celtics" group-title="NBA SCHEDULE",WASHINGTON WIZARDS VS BOSTON CELTICS - 8:30 AM
+http://example.com/was-vs-bos
 
-#EXTINF:-1 tvg-id="zerostreams.9839392d458c9fcc" tvg-name="NBA | New Orleans Pelicans vs Sacramento Kings" group-title="NBA" x-stream-status="unverified",NBA | New Orleans Pelicans vs Sacramento Kings
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/nba6.m3u8
+#EXTINF:-1 tvg-name="Miami Heat vs Chicago Bulls" group-title="NBA SCHEDULE",MIAMI HEAT VS CHICAGO BULLS - 9:00 AM
+http://example.com/mia-vs-chi
+
+#EXTINF:-1 tvg-name="Golden State Warriors vs Memphis Grizzlies" group-title="NBA SCHEDULE",GOLDEN STATE WARRIORS VS MEMPHIS GRIZZLIES - 9:00 AM
+http://example.com/gsw-vs-mem
+
+#EXTINF:-1 tvg-name="Milwaukee Bucks vs Dallas Mavericks" group-title="NBA SCHEDULE",MILWAUKEE BUCKS VS DALLAS MAVERICKS - 9:00 AM
+http://example.com/mil-vs-dal
+
+#EXTINF:-1 tvg-name="New York Knicks vs Houston Rockets" group-title="NBA SCHEDULE",NEW YORK KNICKS VS HOUSTON ROCKETS - 9:30 AM
+http://example.com/nyk-vs-hou
+
+#EXTINF:-1 tvg-name="Atlanta Hawks vs Phoenix Suns" group-title="NBA SCHEDULE",ATLANTA HAWKS VS PHOENIX SUNS - 10:00 AM
+http://example.com/atl-vs-phx
+
+#EXTINF:-1 tvg-name="Minnesota Timberwolves vs Utah Jazz" group-title="NBA SCHEDULE",MINNESOTA TIMBERWOLVES VS UTAH JAZZ - 10:00 AM
+http://example.com/min-vs-uta
+
+#EXTINF:-1 tvg-name="New Orleans Pelicans vs Los Angeles Lakers" group-title="NBA SCHEDULE",NEW ORLEANS PELICANS VS LOS ANGELES LAKERS - 11:00 AM
+http://example.com/nop-vs-lal
+
 
 #EXTINF:-1 tvg-id="cg_a2z" tvg-name="A2Z" tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="LOCAL CHANNEL",A2Z
 http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqHRrK8UUahwItHhKpXgPXKytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001176&contentid=ch00000000000000001176&videoid=ch00000090990000001087&recommendtype=0&userid=1287297673984&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=U4DB4Z0H2EXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
