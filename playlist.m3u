@@ -458,3 +458,13 @@ http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87H
 http://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_ott.mpd
 #EXTINF:-1 tvg-name="Xingkong" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHzEmFZaNE5sKGd0-VsgK4zyJms0kvnA_ZIQ&amp;amp;amp;amp;amp;amp;amp;amp;amp;s" group-title="ENTERTAINMENT  INTERNATIONAL",Xingkong
 http://136.239.173.3:6610/001/2/ch00000090990000001337/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpMjcsBWP9w%2FYVgaofn83OeytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001828&contentid=ch00000000000000001828&videoid=ch00000090990000001337&recommendtype=0&userid=1534004098099&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=6OJMVZ8AUZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
+#EXTINF:-1 tvg-id="4f6ee69d-8875-42b2-a447-83d9f54152c7" tvg-name="NBA | San Antonio Spurs vs Cleveland Cavaliers" group-title="NBA",NBA | San Antonio Spurs vs Cleveland Cavaliers
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89071.m3u8
+
+#EXTINF:-1 tvg-id="57259535-06d6-44bb-8dfb-743b9ff8d2e3" tvg-name="NBA | Denver Nuggets vs Portland Trail Blazers" group-title="NBA",NBA | Denver Nuggets vs Portland Trail Blazers
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89072.m3u8
