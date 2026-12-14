@@ -1,37 +1,59 @@
 #EXTM3U
-
-#EXTINF:-1 tvg-id="5005368f-f564-4662-8c37-520feacd2efd" tvg-name="Toronto Raptors vs Charlotte Hornets" group-title="NBA",TORONTO RAPTORS VS CHARLOTTE HORNETS
+#EXTINF:-1 tvg-id="5005368f-f564-4662-8c37-520feacd2efd" tvg-name="NBA | Toronto Raptors vs Charlotte Hornets" group-title="NBA" x-stream-status="unverified",NBA | Toronto Raptors vs Charlotte Hornets
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="abc2a0c7-a00c-4045-bb48-ac06e63810e2" tvg-name="Brooklyn Nets vs Detroit Pistons" group-title="NBA",BROOKLYN NETS VS DETROIT PISTONS
+#EXTINF:-1 tvg-id="abc2a0c7-a00c-4045-bb48-ac06e63810e2" tvg-name="NBA | Brooklyn Nets vs Detroit Pistons" group-title="NBA" x-stream-status="unverified",NBA | Brooklyn Nets vs Detroit Pistons
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="add280cc-83b6-44f8-b391-e60c1da6cb19" tvg-name="Philadelphia 76ers vs Orlando Magic" group-title="NBA",PHILADELPHIA 76ERS VS ORLANDO MAGIC
+#EXTINF:-1 tvg-id="add280cc-83b6-44f8-b391-e60c1da6cb19" tvg-name="NBA | Philadelphia 76ers vs Orlando Magic" group-title="NBA" x-stream-status="unverified",NBA | Philadelphia 76ers vs Orlando Magic
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="cfcc8aca-2c4e-47e5-91f4-cf409a003ffe" tvg-name="Washington Wizards vs Boston Celtics" group-title="NBA",WASHINGTON WIZARDS VS BOSTON CELTICS
+#EXTINF:-1 tvg-id="cfcc8aca-2c4e-47e5-91f4-cf409a003ffe" tvg-name="NBA | Washington Wizards vs Boston Celtics" group-title="NBA" x-stream-status="unverified",NBA | Washington Wizards vs Boston Celtics
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="03a50327-27d1-42d1-a5d2-c899c46ea887" tvg-name="Miami Heat vs Chicago Bulls" group-title="NBA",MIAMI HEAT VS CHICAGO BULLS
+#EXTINF:-1 tvg-id="03a50327-27d1-42d1-a5d2-c899c46ea887" tvg-name="NBA | Miami Heat vs Chicago Bulls" group-title="NBA" x-stream-status="unverified",NBA | Miami Heat vs Chicago Bulls
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="87809d11-9bfe-4856-965e-1969556700d7" tvg-name="Golden State Warriors vs Memphis Grizzlies" group-title="NBA",GOLDEN STATE WARRIORS VS MEMPHIS GRIZZLIES
+#EXTINF:-1 tvg-id="87809d11-9bfe-4856-965e-1969556700d7" tvg-name="NBA | Golden State Warriors vs Memphis Grizzlies" group-title="NBA" x-stream-status="unverified",NBA | Golden State Warriors vs Memphis Grizzlies
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="993a69f8-b3f3-4256-883a-e38d4bb4d6a7" tvg-name="Milwaukee Bucks vs Dallas Mavericks" group-title="NBA",MILWAUKEE BUCKS VS DALLAS MAVERICKS
+#EXTINF:-1 tvg-id="993a69f8-b3f3-4256-883a-e38d4bb4d6a7" tvg-name="NBA | Milwaukee Bucks vs Dallas Mavericks" group-title="NBA" x-stream-status="unverified",NBA | Milwaukee Bucks vs Dallas Mavericks
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="51dfad20-2dd0-425b-bbb4-a0e9e4a8a715" tvg-name="New York Knicks vs Houston Rockets" group-title="NBA",NEW YORK KNICKS VS HOUSTON ROCKETS
+#EXTINF:-1 tvg-id="51dfad20-2dd0-425b-bbb4-a0e9e4a8a715" tvg-name="NBA | New York Knicks vs Houston Rockets" group-title="NBA" x-stream-status="unverified",NBA | New York Knicks vs Houston Rockets
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="5d63637c-3013-4656-b650-d374c5e82ede" tvg-name="Atlanta Hawks vs Phoenix Suns" group-title="NBA",ATLANTA HAWKS VS PHOENIX SUNS
+#EXTINF:-1 tvg-id="5d63637c-3013-4656-b650-d374c5e82ede" tvg-name="NBA | Atlanta Hawks vs Phoenix Suns" group-title="NBA" x-stream-status="unverified",NBA | Atlanta Hawks vs Phoenix Suns
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="a22a4ca2-b321-41e2-af55-5dad29f05873" tvg-name="Minnesota Timberwolves vs Utah Jazz" group-title="NBA",MINNESOTA TIMBERWOLVES VS UTAH JAZZ
+#EXTINF:-1 tvg-id="a22a4ca2-b321-41e2-af55-5dad29f05873" tvg-name="NBA | Minnesota Timberwolves vs Utah Jazz" group-title="NBA" x-stream-status="unverified",NBA | Minnesota Timberwolves vs Utah Jazz
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
-#EXTINF:-1 tvg-id="814e1b39-5673-4662-9cfe-a152a101e0e1" tvg-name="New Orleans Pelicans vs Los Angeles Lakers" group-title="NBA",NEW ORLEANS PELICANS VS LOS ANGELES LAKERS
+#EXTINF:-1 tvg-id="814e1b39-5673-4662-9cfe-a152a101e0e1" tvg-name="NBA | New Orleans Pelicans vs Los Angeles Lakers" group-title="NBA" x-stream-status="unverified",NBA | New Orleans Pelicans vs Los Angeles Lakers
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
+
 
 
 #EXTINF:-1 tvg-id="cg_a2z" tvg-name="A2Z" tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="LOCAL CHANNEL",A2Z
