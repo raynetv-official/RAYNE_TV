@@ -1,39 +1,37 @@
-
-
 #EXTM3U
 
 #EXTINF:-1 tvg-id="5005368f-f564-4662-8c37-520feacd2efd" tvg-name="Toronto Raptors vs Charlotte Hornets" group-title="NBA",TORONTO RAPTORS VS CHARLOTTE HORNETS
-http://example.com/tor-vs-cha
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="abc2a0c7-a00c-4045-bb48-ac06e63810e2" tvg-name="Brooklyn Nets vs Detroit Pistons" group-title="NBA",BROOKLYN NETS VS DETROIT PISTONS
-http://example.com/bkn-vs-det
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="add280cc-83b6-44f8-b391-e60c1da6cb19" tvg-name="Philadelphia 76ers vs Orlando Magic" group-title="NBA",PHILADELPHIA 76ERS VS ORLANDO MAGIC
-http://example.com/phi-vs-orl
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="cfcc8aca-2c4e-47e5-91f4-cf409a003ffe" tvg-name="Washington Wizards vs Boston Celtics" group-title="NBA",WASHINGTON WIZARDS VS BOSTON CELTICS
-http://example.com/was-vs-bos
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="03a50327-27d1-42d1-a5d2-c899c46ea887" tvg-name="Miami Heat vs Chicago Bulls" group-title="NBA",MIAMI HEAT VS CHICAGO BULLS
-http://example.com/mia-vs-chi
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="87809d11-9bfe-4856-965e-1969556700d7" tvg-name="Golden State Warriors vs Memphis Grizzlies" group-title="NBA",GOLDEN STATE WARRIORS VS MEMPHIS GRIZZLIES
-http://example.com/gsw-vs-mem
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="993a69f8-b3f3-4256-883a-e38d4bb4d6a7" tvg-name="Milwaukee Bucks vs Dallas Mavericks" group-title="NBA",MILWAUKEE BUCKS VS DALLAS MAVERICKS
-http://example.com/mil-vs-dal
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="51dfad20-2dd0-425b-bbb4-a0e9e4a8a715" tvg-name="New York Knicks vs Houston Rockets" group-title="NBA",NEW YORK KNICKS VS HOUSTON ROCKETS
-http://example.com/nyk-vs-hou
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="5d63637c-3013-4656-b650-d374c5e82ede" tvg-name="Atlanta Hawks vs Phoenix Suns" group-title="NBA",ATLANTA HAWKS VS PHOENIX SUNS
-http://example.com/atl-vs-phx
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="a22a4ca2-b321-41e2-af55-5dad29f05873" tvg-name="Minnesota Timberwolves vs Utah Jazz" group-title="NBA",MINNESOTA TIMBERWOLVES VS UTAH JAZZ
-http://example.com/min-vs-uta
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 #EXTINF:-1 tvg-id="814e1b39-5673-4662-9cfe-a152a101e0e1" tvg-name="New Orleans Pelicans vs Los Angeles Lakers" group-title="NBA",NEW ORLEANS PELICANS VS LOS ANGELES LAKERS
-http://example.com/nop-vs-lal
+http://user.scalecdn.co:8080/live/LorenaTamayo/5039911146/89060.m3u8
 
 
 #EXTINF:-1 tvg-id="cg_a2z" tvg-name="A2Z" tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="LOCAL CHANNEL",A2Z
