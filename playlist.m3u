@@ -478,5 +478,6 @@ http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249145.ts
 #EXTINF:-1 tvg-name="Los Angeles Lakers vs. Minnesota Timberwolves" group-title="NBA",Los Angeles Lakers vs Minnesota Timberwolves
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249146.ts
 #EXTINF:-1 tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/de/NBA_TV_Philippines.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" group-title="SPORTS",NBA Philippines
+#KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2f7c9a615d834e40b2188a6d3c7f9042:41d2ade5ff1798859420e925d5d2080d
 https://ucdn.mediaquest.com.ph/bpk-tv/cgnl_nba/default/index.mpd
