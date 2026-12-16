@@ -465,29 +465,29 @@ http://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_ott.mpd
 http://136.239.173.3:6610/001/2/ch00000090990000001337/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpMjcsBWP9w%2FYVgaofn83OeytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001828&contentid=ch00000000000000001828&videoid=ch00000090990000001337&recommendtype=0&userid=1534004098099&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=6OJMVZ8AUZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 
-#EXTINF:-1 CUID="5002" tvg-name="Washington Wizards vs. Boston Celtics" group-title="NBA",NBA: Washington Wizards vs. Boston Celtics
+#EXTINF:-1 CUID="5002" tvg-name="Washington Wizards vs. Boston Celtics" group-title="NBA",Washington Wizards vs. Boston Celtics
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249134.ts
-#EXTINF:-1 CUID="5009" tvg-name="Los Angeles Clippers vs. Charlotte Hornets" group-title="NBA",NBA: Los Angeles Clippers vs. Charlotte Hornets
+#EXTINF:-1 CUID="5009" tvg-name="Los Angeles Clippers vs. Charlotte Hornets" group-title="NBA",Los Angeles Clippers vs. Charlotte Hornets
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249135.ts
-#EXTINF:-1 CUID="5010" tvg-name="Phoenix Suns vs. Detroit Pistons" group-title="NBA",NBA: Phoenix Suns vs. Detroit Pistons
+#EXTINF:-1 CUID="5010" tvg-name="Phoenix Suns vs. Detroit Pistons" group-title="NBA",Phoenix Suns vs. Detroit Pistons
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249136.ts
-#EXTINF:-1 CUID="5011" tvg-name="Golden State Warriors vs. Indiana Pacers" group-title="NBA",NBA: Golden State Warriors vs. Indiana Pacers
+#EXTINF:-1 CUID="5011" tvg-name="Golden State Warriors vs. Indiana Pacers" group-title="NBA",Golden State Warriors vs. Indiana Pacers
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249137.ts
-#EXTINF:-1 CUID="5012" tvg-name="Cleveland Cavaliers vs. Orlando Magic" group-title="NBA",NBA: Cleveland Cavaliers vs. Orlando Magic
+#EXTINF:-1 CUID="5012" tvg-name="Cleveland Cavaliers vs. Orlando Magic" group-title="NBA",Cleveland Cavaliers vs. Orlando Magic
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249138.ts
-#EXTINF:-1 CUID="5013" tvg-name="Dallas Mavericks vs. Brooklyn Nets" group-title="NBA",NBA: Dallas Mavericks vs. Brooklyn Nets
+#EXTINF:-1 CUID="5013" tvg-name="Dallas Mavericks vs. Brooklyn Nets" group-title="NBA",Dallas Mavericks vs. Brooklyn Nets
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249139.ts
-#EXTINF:-1 CUID="5014" tvg-name="San Antonio Spurs vs. Toronto Raptors" group-title="NBA",NBA: San Antonio Spurs vs. Toronto Raptors
+#EXTINF:-1 CUID="5014" tvg-name="San Antonio Spurs vs. Toronto Raptors" group-title="NBA",San Antonio Spurs vs. Toronto Raptors
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249140.ts
-#EXTINF:-1 CUID="5015" tvg-name="Utah Jazz vs. Chicago Bulls" group-title="NBA",NBA: Utah Jazz vs. Chicago Bulls
+#EXTINF:-1 CUID="5015" tvg-name="Utah Jazz vs. Chicago Bulls" group-title="NBA",Utah Jazz vs. Chicago Bulls
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249141.ts
-#EXTINF:-1 CUID="5016" tvg-name="Miami Heat vs. Memphis Grizzlies" group-title="NBA",NBA: Miami Heat vs. Memphis Grizzlies
+#EXTINF:-1 CUID="5016" tvg-name="Miami Heat vs. Memphis Grizzlies" group-title="NBA",Miami Heat vs. Memphis Grizzlies
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249142.ts
-#EXTINF:-1 CUID="5003" tvg-name="New York Knicks vs. New Orleans Pelicans" group-title="NBA",NBA: New York Knicks vs. New Orleans Pelicans
+#EXTINF:-1 CUID="5003" tvg-name="New York Knicks vs. New Orleans Pelicans" group-title="NBA",New York Knicks vs. New Orleans Pelicans
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249143.ts
-#EXTINF:-1 CUID="5004" tvg-name="Sacramento Kings vs. Oklahoma City Thunder" group-title="NBA",NBA: Sacramento Kings vs. Oklahoma City Thunder
+#EXTINF:-1 CUID="5004" tvg-name="Sacramento Kings vs. Oklahoma City Thunder" group-title="NBA",Sacramento Kings vs. Oklahoma City Thunder
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249144.ts
-#EXTINF:-1 CUID="5005" tvg-name="Milwaukee Bucks vs. Houston Rockets" group-title="NBA",NBA: Milwaukee Bucks vs. Houston Rockets
+#EXTINF:-1 CUID="5005" tvg-name="Milwaukee Bucks vs. Houston Rockets" group-title="NBA",Milwaukee Bucks vs. Houston Rockets
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249145.ts
-#EXTINF:-1 CUID="5006" tvg-name="Los Angeles Lakers vs. Minnesota Timberwolves" group-title="NBA",NBA: Los Angeles Lakers vs. Minnesota Timberwolves
+#EXTINF:-1 CUID="5006" tvg-name="Los Angeles Lakers vs. Minnesota Timberwolves" group-title="NBA",Los Angeles Lakers vs. Minnesota Timberwolves
 http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249146.ts
