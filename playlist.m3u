@@ -43,6 +43,11 @@ https://s.rocketdns.info:443/live/LorenaTamayo/5039911146/89075.ts
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nba13.m3u8
+#EXTINF:-1 tvg-name="Washington Wizards vs. Boston Celtics" group-title="NBA",Washington Wizards vs Boston Celtics
+http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249134.ts
+#EXTINF:-1 tvg-name="Los Angeles Clippers vs. Charlotte Hornets" group-title="NBA",Los Angeles Clippers vs Charlotte Hornets
+http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249135.ts
+
 #EXTINF:-1 tvg-id="cg_a2z" tvg-name="A2Z" tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="LOCAL CHANNEL",A2Z
 http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqHRrK8UUahwItHhKpXgPXKytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001176&contentid=ch00000000000000001176&videoid=ch00000090990000001087&recommendtype=0&userid=1287297673984&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=U4DB4Z0H2EXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="aliw.ph" tvg-name="ALIW23" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/master/countries/philippines/aliw-channel-23-ph.png" group-title="LOCAL CHANNEL",ALIW23
@@ -451,10 +456,7 @@ http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87H
 http://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_ott.mpd
 #EXTINF:-1 tvg-name="Xingkong" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHzEmFZaNE5sKGd0-VsgK4zyJms0kvnA_ZIQ&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;s" group-title="ENTERTAINMENT  INTERNATIONAL",Xingkong
 http://136.239.173.3:6610/001/2/ch00000090990000001337/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpMjcsBWP9w%2FYVgaofn83OeytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001828&contentid=ch00000000000000001828&videoid=ch00000090990000001337&recommendtype=0&userid=1534004098099&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=6OJMVZ8AUZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
-#EXTINF:-1 tvg-name="Washington Wizards vs. Boston Celtics" group-title="NBA",Washington Wizards vs Boston Celtics
-http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249134.ts
-#EXTINF:-1 tvg-name="Los Angeles Clippers vs. Charlotte Hornets" group-title="NBA",Los Angeles Clippers vs Charlotte Hornets
-http://hardcoremedia.xyz/live/cgYH9gdj4/DCpFQXtyao/249135.ts
+
 #EXTINF:-1 tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/de/NBA_TV_Philippines.png?utm_source=en.wikipedia.org&amp;amp;amp;utm_campaign=index&amp;amp;amp;utm_content=original" group-title="SPORTS",NBA Philippines
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2f7c9a615d834e40b2188a6d3c7f9042:41d2ade5ff1798859420e925d5d2080d
