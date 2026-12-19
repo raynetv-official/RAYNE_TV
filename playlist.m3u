@@ -61,7 +61,7 @@ http://136.239.159.20:6610/001/2/ch00000090990000001125/manifest.mpd?AuthInfo=v8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1f7c9a425d864e30b2198a3c6f7d5041:b392ee3cd42686a8cff3070eef614745
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_dreamworks_hd1/default/index.mpd
-#EXTINF:-1 tvg-id="cg_dreamworktag" tvg-name="DreamWorks Tagalog" tvg-logo="https://www.dreamworks.com/storage/cms-uploads/dreamworks-shared.jpg" group-title="KIDS CHANNEL",DreamWorks Tagalog
+#EXTINF:-1 tvg-id="cg_dreamworktag" tvg-name="DreamWorks Tagalog" tvg-logo="https://logo.m3uassets.com/beindreamwork.png" group-title="KIDS CHANNEL",DreamWorks Tagalog
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6f9c3a218d454b70a2187e5c3d6f9042:337ca7b74b462dd1ba7441553614538a
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_dreamworktag/default/index.mpd
