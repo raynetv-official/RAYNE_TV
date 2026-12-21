@@ -427,3 +427,5 @@ https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 http://skysmt.com:80/live/1282839393@@/23939394949/242467.ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/kmbpmock/images/2/27/CCPh_Mod_2025.png/revision/latest?cb=20260111134656" group-title="KIDS CHANNEL",Cartoon Channel PH
 https://183.giatvcdn.com/giatvplayout7/giatv-209905/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="TEST CHANNEL",TEST CHANNDL
+https://rise2the.top/aldous/1797905363/neiMkTeFHONv3MSFVzBofw/hls/nba1/stream.m3u8
