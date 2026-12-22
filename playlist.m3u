@@ -1,4 +1,26 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-id="401910159" group-title="NBA",Philadelphia 76ers VS Charlotte Hornets
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba1/stream.m3u8
+#EXTINF:-1 tvg-id="401910160" group-title="NBA",New York Knicks VS Cleveland Cavaliers
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba3/stream.m3u8
+#EXTINF:-1 tvg-id="401910161" group-title="NBA",Sacramento Kings VS Orlando Magic
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba2/stream.m3u8
+#EXTINF:-1 tvg-id="401910162" group-title="NBA",Portland Trail Blazers VS Brooklyn Nets
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba4/stream.m3u8
+#EXTINF:-1 tvg-id="401910163" group-title="NBA",Chicago Bulls VS Miami Heat
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba5/stream.m3u8
+#EXTINF:-1 tvg-id="401910164" group-title="NBA",Phoenix Suns VS Minnesota Timberwolves
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba6/stream.m3u8
+#EXTINF:-1 tvg-id="401910165" group-title="NBA",Memphis Grizzlies VS New Orleans Pelicans
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba8/stream.m3u8
+#EXTINF:-1 tvg-id="401910166" group-title="NBA",Milwaukee Bucks VS San Antonio Spurs
+https://rise2the.top/aldous/1797919319/lgsEY8SNij3LZDfyMC8Vhg/hls/nba7/stream.m3u8
+#EXTINF:-1 tvg-id="401910167" group-title="NBA",Indiana Pacers VS Los Angeles Lakers
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba9/stream.m3u8
+#EXTINF:-1 tvg-id="401910168" group-title="NBA",Denver Nuggets VS Los Angeles Clippers
+https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba10/stream.m3u8
+
 #EXTINF:-1 tvg-id="cg_a2z" tvg-name="A2Z" tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="LOCAL CHANNEL",A2Z
 http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqHRrK8UUahwItHhKpXgPXKytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001176&contentid=ch00000000000000001176&videoid=ch00000090990000001087&recommendtype=0&userid=1287297673984&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=U4DB4Z0H2EXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="aliw.ph" tvg-name="ALIW23" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/master/countries/philippines/aliw-channel-23-ph.png" group-title="LOCAL CHANNEL",ALIW23
@@ -427,23 +449,4 @@ https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 http://skysmt.com:80/live/1282839393@@/23939394949/242467.ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/kmbpmock/images/2/27/CCPh_Mod_2025.png/revision/latest?cb=20260111134656" group-title="KIDS CHANNEL",Cartoon Channel PH
 https://183.giatvcdn.com/giatvplayout7/giatv-209905/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="401910159" group-title="NBA",76ers @ Hornets · LIVE Q2 2:14
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba1/stream.m3u8
-#EXTINF:-1 tvg-id="401910160" group-title="NBA",Knicks @ Cavaliers · LIVE Q2 3:21
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba3/stream.m3u8
-#EXTINF:-1 tvg-id="401910161" group-title="NBA",Kings @ Magic · LIVE Q2 3:26
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba2/stream.m3u8
-#EXTINF:-1 tvg-id="401910162" group-title="NBA",Trail Blazers @ Nets · LIVE Q1 1:58
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba4/stream.m3u8
-#EXTINF:-1 tvg-id="401910163" group-title="NBA",Bulls @ Heat · LIVE Q1 1:15
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba5/stream.m3u8
-#EXTINF:-1 tvg-id="401910164" group-title="NBA",Suns @ Timberwolves · Today 09:00
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba6/stream.m3u8
-#EXTINF:-1 tvg-id="401910165" group-title="NBA",Grizzlies @ Pelicans · Today 09:00
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba8/stream.m3u8
-#EXTINF:-1 tvg-id="401910166" group-title="NBA",Bucks @ Spurs · Today 09:00
-https://rise2the.top/aldous/1797919319/lgsEY8SNij3LZDfyMC8Vhg/hls/nba7/stream.m3u8
-#EXTINF:-1 tvg-id="401910167" group-title="NBA",Pacers @ Lakers · Today 11:00
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba9/stream.m3u8
-#EXTINF:-1 tvg-id="401910168" group-title="NBA",Nuggets @ Clippers · Today 11:30
-https://rise2the.top/aldous/1797918938/tyJ0xtBwM_LqdztEnmXshA/hls/nba10/stream.m3u8
+
