@@ -1,4 +1,12 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-id="401910169" group-title="NBA",Raptors @ Wizards
+https://rise2the.top/aldous/1798002346/vf74HWWID34aCz2Ul-fUeQ/hls/nba1/stream.m3u8
+#EXTINF:-1 tvg-id="401910170" group-title="NBA",Pistons @ Thunder
+https://rise2the.top/aldous/1798002346/vf74HWWID34aCz2Ul-fUeQ/hls/nba2/stream.m3u8
+#EXTINF:-1 tvg-id="401910171" group-title="NBA",Mavericks @ Warriors
+https://rise2the.top/aldous/1798002346/vf74HWWID34aCz2Ul-fUeQ/hls/nba3/stream.m3u8
+
 #EXTINF:-1 tvg-id="cg_a2z" tvg-name="A2Z" tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="LOCAL CHANNEL",A2Z
 http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqHRrK8UUahwItHhKpXgPXKytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001176&contentid=ch00000000000000001176&videoid=ch00000090990000001087&recommendtype=0&userid=1287297673984&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=U4DB4Z0H2EXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="aliw.ph" tvg-name="ALIW23" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/master/countries/philippines/aliw-channel-23-ph.png" group-title="LOCAL CHANNEL",ALIW23
@@ -427,9 +435,3 @@ https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 http://skysmt.com:80/live/1282839393@@/23939394949/242467.ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/kmbpmock/images/2/27/CCPh_Mod_2025.png/revision/latest?cb=20260111134656" group-title="KIDS CHANNEL",Cartoon Channel PH
 https://183.giatvcdn.com/giatvplayout7/giatv-209905/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="401910169" group-title="NBA",Raptors @ Wizards
-https://rise2the.top/aldous/1798002346/vf74HWWID34aCz2Ul-fUeQ/hls/nba1/stream.m3u8
-#EXTINF:-1 tvg-id="401910170" group-title="NBA",Pistons @ Thunder
-https://rise2the.top/aldous/1798002346/vf74HWWID34aCz2Ul-fUeQ/hls/nba2/stream.m3u8
-#EXTINF:-1 tvg-id="401910171" group-title="NBA",Mavericks @ Warriors
-https://rise2the.top/aldous/1798002346/vf74HWWID34aCz2Ul-fUeQ/hls/nba3/stream.m3u8
