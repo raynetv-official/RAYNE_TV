@@ -9,7 +9,7 @@ http://136.239.158.10:6610/001/2/ch00000090990000001179/manifest.mpd?AuthInfo=v8
 http://136.239.159.20:6610/001/2/ch00000090990000001314/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bp7Iya5QVRTA1RELFN4tQIJytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001814&contentid=ch00000000000000001814&videoid=ch00000090990000001314&recommendtype=0&userid=1863730940752&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=689D0763BF7XXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="gma.click" tvg-name="GMA 7" tvg-logo="https://i.imgur.com/Cu1tAY8.png" group-title="LOCAL CHANNEL",GMA 7
 http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
-#EXTINF:-1 tvg-id="GMA.Life.TV.us2" tvg-name="GMA Life TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cd/GMA_LifeTV_logo.png?utm_source=en.wikipedia.org&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;utm_campaign=index&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;utm_content=original" group-title="LOCAL CHANNEL",GMA Life TV
+#EXTINF:-1 tvg-id="GMA.Life.TV.us2" tvg-name="GMA Life TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cd/GMA_LifeTV_logo.png?utm_source=en.wikipedia.org&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;utm_campaign=index&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;utm_content=original" group-title="LOCAL CHANNEL",GMA Life TV
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 http://line.conex-tivi.cc:80/live/R6GJ59/W1FHJP/901277.ts
@@ -29,3 +29,39 @@ http://136.239.173.2:6610/001/2/ch00000090990000001286/manifest.mpd?AuthInfo=v87
 https://ucdn.mediaquest.com.ph/bpk-tv/kapatid_hd/default/index.mpd
 #EXTINF:-1 tvg-id="kapamilya-channel.click" tvg-name="Kapamilya Channel HD" tvg-logo="https://i.imgur.com/ZxXb6Zk.png" group-title="LOCAL CHANNEL",Kapamilya Channel HD
 http://136.239.173.2:6610/001/2/ch00000090990000001286/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bqw65FFCygtQMRRIUPF0xuXytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001694&contentid=ch00000000000000001694&videoid=ch00000090990000001286&recommendtype=0&userid=1004802317138&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=CCJLYZ04O9IXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+#EXTINF:-1 tvg-id="1" group-title="NBA",New Orleans Pelicans vs Toronto Raptors
+http://lordstreams.live/live/alon/alon/5438.m3u8
+#EXTINF:-1 tvg-id="2" group-title="NBA",Cleveland Cavaliers vs Boston Celtics
+http://lordstreams.live/live/alon/alon/5437.m3u8
+#EXTINF:-1 tvg-id="3" group-title="NBA",Golden State Warriors vs Phoenix Suns
+http://lordstreams.live/live/alon/alon/5436.m3u8
+#EXTINF:-1 tvg-id="4" group-title="NBA",Minnesota Timberwolves vs Denver Nuggets
+http://lordstreams.live/live/alon/alon/5435.m3u8
+#EXTINF:-1 tvg-id="5" group-title="NBA",San Antonio Spurs vs Memphis Grizzlies
+http://lordstreams.live/live/alon/alon/5434.m3u8
+#EXTINF:-1 tvg-id="6" group-title="NBA",Milwaukee Bucks vs Oklahoma City Thunder
+http://lordstreams.live/live/alon/alon/5433.m3u8
+#EXTINF:-1 tvg-id="7" group-title="NBA",Brooklyn Nets vs Portland Trail Blazers
+http://lordstreams.live/live/alon/alon/5432.m3u8
+#EXTINF:-1 tvg-id="8" group-title="NBA",Philadelphia 76ers vs Sacramento Kings
+http://lordstreams.live/live/alon/alon/5431.m3u8
+#EXTINF:-1 tvg-id="9" group-title="NBA",Houston Rockets vs Los Angeles Lakers
+http://lordstreams.live/live/alon/alon/5430.m3u8
+#EXTINF:-1 tvg-id="5" group-title="NBA",Chicago Bulls vs Atlanta Hawks
+https://example.com/nba1.m3u8
+#EXTINF:-1 tvg-id="6" group-title="NBA",Orlando Magic vs Charlotte Hornets
+https://example.com/nba2.m3u8
+#EXTINF:-1 tvg-id="3" group-title="NBA",Los Angeles Clippers vs Indiana Pacers
+https://example.com/nba3.m3u8
+#EXTINF:-1 tvg-id="7" group-title="NBA",Miami Heat vs Dallas Mavericks
+https://example.com/nba4.m3u8
+#EXTINF:-1 tvg-id="8" group-title="NBA",San Antonio Spurs vs Memphis Grizzlies
+https://example.com/nba5.m3u8
+#EXTINF:-1 tvg-id="9" group-title="NBA",Milwaukee Bucks vs Oklahoma City Thunder
+https://example.com/nba6.m3u8
+#EXTINF:-1 tvg-id="10" group-title="NBA",Brooklyn Nets vs Portland Trail Blazers
+https://example.com/nba7.m3u8
+#EXTINF:-1 tvg-id="11" group-title="NBA",Philadelphia 76ers vs Sacramento Kings
+https://example.com/nba8.m3u8
+#EXTINF:-1 tvg-id="12" group-title="NBA",Houston Rockets vs Los Angeles Lakers
+https://example.com/nba9.m3u8
